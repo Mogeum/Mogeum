@@ -6,9 +6,8 @@ React / Next.js · Vue / Nuxt · React Native
 
 ## Direction
 
-기획부터 배포까지 전 과정을 AI와 함께 혼자 완수하는 구조를 만드는 것이 목표입니다.  
-AI를 도구로 쓰는 게 아니라, 각자 역할을 가진 비서들이 일하고 내가 의사결정과 검수를 맡는 방식 — 1인 프로덕트지만 팀처럼 움직이는 개발 구조를 지향합니다.  
-그 위에서 추천·통계·챗봇 같은 AI 기능을 서비스 안에 직접 녹여내는 것도 관심 영역입니다.
+기획부터 배포까지 전 과정을 AI와 함께 혼자 완수하는 구조를 만드는 것이 목표입니다.
+빌더가 되기 위해 ai를 각자 역할을 가진 비서들이 되고 제가 의사결정과 검수를 맡는 방식으로 사용중입니다.
 
 ---
 
@@ -36,6 +35,13 @@ AI를 도구로 쓰는 게 아니라, 각자 역할을 가진 비서들이 일�
 ArtTokTalk 앱에 API를 제공하는 Fastify 백엔드와 Next.js 백오피스를 Turborepo 모노레포로 구성.  
 백엔드는 Agent가 주도하고 사람이 프론트엔드를 담당하는 AX 방식으로 운영합니다.  
 → [GitHub](https://github.com/Mogeum/art-toktalk-server)
+
+**mood-receipt** · Next.js 16 · NestJS · Prisma · PostgreSQL · Turborepo  
+영화·전시·책·공연 등 개인의 문화 경험을 영수증 형태로 기록하고 쌓아보는 노트 서비스.  
+Turborepo 모노레포로 web·api·공유 타입 패키지를 함께 관리하고, Google OAuth와 httpOnly 쿠키 기반 JWT 인증을 적용했습니다.  
+`*.vercel.app`·`*.onrender.com`이 Public Suffix List에 등록돼 cross-site로 취급되는 쿠키 문제를 Next.js Route Handler 동일 출처 프록시로 해결했습니다.  
+요구사항·의사결정·검수는 사람이, 구현은 Claude가 맡는 AI 코딩 방식으로 기능 단위 진행합니다.  
+→ [Live](https://mood-receipt-dun.vercel.app/) · [GitHub](https://github.com/Mogeum/mood-receipt)
 
 ---
 
